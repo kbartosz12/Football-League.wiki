@@ -1,5 +1,3 @@
-Informacje na temat instalacji i uruchomienia aplikacji
-
 Aby zainstalować aplikację zeskauj poniższy kod QR:
 
 
