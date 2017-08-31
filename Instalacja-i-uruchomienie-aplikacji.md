@@ -1,0 +1,1 @@
+Informacje na temat instalacji i uruchomienia aplikacji
